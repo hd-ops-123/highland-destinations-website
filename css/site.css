@@ -83,7 +83,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 84px
+    height: 72px
 }
 
 .brand {
@@ -93,7 +93,7 @@ a {
 }
 
 .brand img {
-    height: 54px;
+    height: 46px;
     width: auto;
     display: block
 }
@@ -135,7 +135,7 @@ a {
     .nav-links {
         display: none;
         position: absolute;
-        top: 84px;
+        top: 72px;
         left: 0;
         right: 0;
         flex-direction: column;
