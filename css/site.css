@@ -10,6 +10,7 @@
     --muted: #5b6478;
     --line: #d8d1c0;
     --r: 14px;
+    --site-nav-height: 72px;
     --head: Fraunces, Georgia, serif;
     --body: Figtree, system-ui, sans-serif
 }
@@ -83,7 +84,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 72px
+    height: var(--site-nav-height)
 }
 
 .brand {
@@ -135,7 +136,7 @@ a {
     .nav-links {
         display: none;
         position: absolute;
-        top: 72px;
+        top: var(--site-nav-height);
         left: 0;
         right: 0;
         flex-direction: column;

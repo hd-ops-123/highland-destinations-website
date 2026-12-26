@@ -15,6 +15,7 @@
 .gt-hero-actions .btn { min-height: 46px; display: inline-flex; align-items: center; }
 .gt-hero-actions .btn.line { border-color: rgba(255,255,255,.68); color: #fff; }
 .gt-jump { position: sticky; z-index: 15; top: 0; border-bottom: 1px solid var(--gt-line); background: rgba(255,255,255,.97); box-shadow: 0 5px 18px rgba(20,38,50,.04); }
+body.inner:not(.itin-page):not(.itin-detail) .gt-jump { top: var(--site-nav-height); }
 .gt-jump-inner { width: min(1160px, 90%); min-height: 58px; margin: auto; display: flex; align-items: center; gap: 22px; overflow-x: auto; scrollbar-width: thin; white-space: nowrap; }
 .gt-jump-inner > span { color: var(--gt-muted); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .gt-jump a { color: var(--gt-ink); font-size: 14px; text-decoration: none; }

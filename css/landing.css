@@ -28,6 +28,7 @@
 .landing-contact-rail a > span { font-size: 20px; }
 .landing-contact-rail .wa { background: #1f7a4d; }
 .landing-contact-rail a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+body.landing-page [id] { scroll-margin-top: calc(var(--site-nav-height) + 12px); }
 
 @media (min-width: 701px) {
     .landing-page .hero .wrap { box-sizing: border-box; padding-right: 84px; }

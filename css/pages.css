@@ -1,6 +1,21 @@
 /* Inner pages: destination, place and itinerary pages */
 .site-nav.static {
+    position: fixed;
+    inset: 0 0 auto;
+}
+
+body.inner:not(.itin-page):not(.itin-detail) {
+    padding-top: var(--site-nav-height);
+}
+
+body.inner:not(.itin-page):not(.itin-detail) main [id] {
+    scroll-margin-top: calc(var(--site-nav-height) + 12px);
+}
+
+body.inner.itin-page .site-nav.static,
+body.inner.itin-detail .site-nav.static {
     position: relative;
+    inset: auto;
 }
 
 .phero {
