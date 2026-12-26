@@ -12,3 +12,44 @@
 .bhutan-guide .gt-nearby-link { color:#71521f; font-size:14px; font-weight:700; }
 .bhutan-guide .gt-section a:focus-visible { outline:3px solid #a98143; outline-offset:3px; }
 @media(prefers-reduced-motion:reduce){.bhutan-guide .gt-nearby-card{transition:none;}}
+
+/* Image-led route list and linked destination rows on the Bhutan roundup. */
+.bhutan-roundup-page .bhutan-route-list { display:grid; gap:16px; }
+.bhutan-roundup-page .bhutan-route-item { display:grid; grid-template-columns:minmax(0,250px) minmax(0,1fr); overflow:hidden; border:1px solid var(--gt-line); border-radius:12px; background:#fff; color:var(--gt-ink); text-decoration:none; transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease; }
+.bhutan-roundup-page .bhutan-route-item:hover { border-color:#a98143; box-shadow:0 10px 25px rgba(23,40,58,.09); transform:translateY(-2px); }
+.bhutan-roundup-page .bhutan-route-item:focus-visible { outline:3px solid #a98143; outline-offset:3px; }
+.bhutan-roundup-page .bhutan-route-item > img { display:block; width:100%; height:100%; min-height:176px; object-fit:cover; background:#e8ece7; }
+.bhutan-roundup-page .bhutan-route-copy { display:flex; flex-direction:column; align-items:flex-start; padding:20px 24px; }
+.bhutan-roundup-page .bhutan-route-copy .gt-card-label { margin:0 0 7px; }
+.bhutan-roundup-page .bhutan-route-copy h3 { margin:0 0 7px; font-size:22px; line-height:1.25; }
+.bhutan-roundup-page .bhutan-route-copy p { margin:0 0 12px; color:var(--gt-muted); line-height:1.6; }
+.bhutan-roundup-page .bhutan-route-cta { margin-top:auto; color:#71521f; font-size:14px; font-weight:700; line-height:1.45; }
+.bhutan-roundup-page .bhutan-route-item:hover .bhutan-route-cta { text-decoration:underline; text-underline-offset:3px; }
+.bhutan-roundup-page .bhutan-place-list { border-top:1px solid var(--gt-line); }
+.bhutan-roundup-page .bhutan-place { border-bottom:1px solid var(--gt-line); scroll-margin-top:84px; }
+.bhutan-roundup-page .bhutan-place-link { display:grid; grid-template-columns:45px minmax(0,1fr) 92px; align-items:start; gap:16px; padding:20px 0; color:inherit; text-decoration:none; }
+.bhutan-roundup-page .bhutan-place-link:focus-visible { outline:3px solid #a98143; outline-offset:5px; border-radius:4px; }
+.bhutan-roundup-page .bhutan-place-number { color:#a47d42; font:600 20px/1.3 Fraunces,Georgia,serif; }
+.bhutan-roundup-page .bhutan-place-copy { min-width:0; }
+.bhutan-roundup-page .bhutan-place-copy .gt-card-label { margin:0 0 5px; }
+.bhutan-roundup-page .bhutan-place-copy h3 { margin:0 0 6px; font-size:20px; line-height:1.25; }
+.bhutan-roundup-page .bhutan-place-copy p { margin:0 0 7px; max-width:780px; color:var(--gt-muted); line-height:1.6; }
+.bhutan-roundup-page .bhutan-place-copy p:last-child { margin-bottom:0; }
+.bhutan-roundup-page .bhutan-place-guide { align-self:center; justify-self:end; color:#a23d36; font-size:13px; font-weight:700; line-height:1.35; white-space:nowrap; }
+.bhutan-roundup-page .bhutan-place-link:hover .bhutan-place-guide { text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:760px) {
+  .bhutan-roundup-page .bhutan-route-item { grid-template-columns:190px minmax(0,1fr); }
+  .bhutan-roundup-page .bhutan-route-item > img { min-height:160px; }
+  .bhutan-roundup-page .bhutan-route-copy { padding:18px 20px; }
+  .bhutan-roundup-page .bhutan-place-link { grid-template-columns:34px minmax(0,1fr); gap:12px; }
+  .bhutan-roundup-page .bhutan-place-guide { grid-column:2; justify-self:start; }
+}
+@media(max-width:520px) {
+  .bhutan-roundup-page .bhutan-route-item { grid-template-columns:1fr; }
+  .bhutan-roundup-page .bhutan-route-item > img { height:180px; min-height:0; }
+  .bhutan-roundup-page .bhutan-route-copy { padding:18px; }
+  .bhutan-roundup-page .bhutan-place-link { grid-template-columns:30px minmax(0,1fr); gap:10px; padding:17px 0; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .bhutan-roundup-page .bhutan-route-item { transition:none; }
+}

@@ -5,7 +5,7 @@ This is the static, multi-page website for Highland Destinations. It contains tr
 PROJECT STRUCTURE
 
 - index.html is the website homepage.
-- bhutan/ contains the Bhutan overview, destination guides, itinerary hub and package pages.
+- bhutan/ contains the Bhutan complete guide and index (places, route planning, how to reach Bhutan, pre-trip guidance and FAQs), destination guides, itinerary hub and package pages.
 - nepal/ contains the Nepal overview, city guides, itinerary hub and package pages.
 - northeast/ contains the Northeast India overview, state indexes, destination guides and itinerary hub. State folders include Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Sikkim and Tripura.
 - css/ contains shared and destination-specific stylesheets.
@@ -50,4 +50,4 @@ Present supplier itineraries in clear, traveler-facing language. State the route
 
 PUBLISHING
 
-The site is deployed through Vercel from the existing Git repository. Check the Vercel project root directory and production branch before publishing. A push to a non-production branch can be reviewed as a preview; merging to the configured production branch triggers the live deployment.
+The site is deployed through Vercel from the GitHub repository `hd-ops-123/highland-destinations-website`, with `main` as the production branch. Commit and push local changes to `main` to trigger a live Vercel deployment. Check the Vercel deployment status after pushing; other branches can be used for preview deployments.
