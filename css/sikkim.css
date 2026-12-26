@@ -1,0 +1,12 @@
+/* Sikkim destination pages — shared layout remains in site.css and pages.css */
+body:has(.phero) .phero { background: linear-gradient(120deg, rgba(12,35,29,.58), rgba(12,35,29,.12)); }
+#places .pgrid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+#places .pcard { height:100%; }
+#attractions .acards { gap:24px; }
+#attractions .acard .imgbox img { object-fit:cover; }
+@media (max-width:700px) { #places .pgrid { grid-template-columns:repeat(2,minmax(0,1fr)); } #attractions .acards { grid-template-columns:1fr; } }
+
+.sample-route { padding: 56px 0; }
+.sample-day { padding: 22px 24px; margin: 0 0 16px; border: 1px solid rgba(20,55,43,.14); border-radius: 16px; background: rgba(255,255,255,.82); }
+.sample-day h3 { margin: 0 0 8px; }
+.sample-day p { margin: 0; }

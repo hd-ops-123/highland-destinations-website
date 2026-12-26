@@ -1,0 +1,14 @@
+/* Forest and warm-stone palette for the Bhutan guide pages. */
+.bhutan-guide { --gt-ink:#1d3029; --gt-muted:#5d6a61; --gt-line:#dce4dc; --gt-wash:#f3f6f1; --gt-gold:#a98143; }
+.bhutan-guide .gt-hero { background:#16382f; }
+.bhutan-guide .gt-hero-shade { background:linear-gradient(90deg,rgba(8,31,25,.82),rgba(8,31,25,.34) 58%,rgba(8,31,25,.08)),linear-gradient(0deg,rgba(8,31,25,.52),transparent 52%); }
+.bhutan-guide .gt-hero .gt-eyebrow { color:#e6cd9b; }
+.bhutan-guide .gt-fact-icon { background:#edf1e7; color:#496042; }
+.bhutan-guide .gt-note { border-color:#947447; background:#faf7ef; }
+.bhutan-guide .gt-stay-tag { background:#edf2e9; color:#4c6148; }
+.bhutan-guide .gt-nearby-card { color:var(--gt-ink); text-decoration:none; transition:transform .2s ease,box-shadow .2s ease; }
+.bhutan-guide .gt-nearby-card:hover,.bhutan-guide .gt-nearby-card:focus-visible { transform:translateY(-3px); box-shadow:0 12px 28px rgba(23,40,58,.1); }
+.bhutan-guide .gt-nearby-card h3 { margin:0 0 24px; font-size:23px; }
+.bhutan-guide .gt-nearby-link { color:#71521f; font-size:14px; font-weight:700; }
+.bhutan-guide .gt-section a:focus-visible { outline:3px solid #a98143; outline-offset:3px; }
+@media(prefers-reduced-motion:reduce){.bhutan-guide .gt-nearby-card{transition:none;}}

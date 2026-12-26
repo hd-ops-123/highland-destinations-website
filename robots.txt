@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://highlanddestinations.in/sitemap.xml

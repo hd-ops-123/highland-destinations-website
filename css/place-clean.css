@@ -1,0 +1,223 @@
+/* Clean, text-first layout for place pages: slim heading, numbered list, sticky map.
+   Link this after pages.css and the destination css on the page. */
+
+body.pc-page {
+  background: #fff;
+}
+
+.pc-wrap {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+/* Heading */
+.pc-head {
+  padding: 28px 0 30px;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+
+.pc-head .crumbs {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.pc-head .crumbs a:hover {
+  color: var(--gold);
+}
+
+.pc-head h1 {
+  margin: 0 0 12px;
+  font-size: clamp(34px, 5vw, 52px);
+}
+
+.pc-head .lead {
+  max-width: 68ch;
+  margin: 0 0 22px;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.pc-head .actions {
+  margin-top: 0;
+}
+
+.pc-head .btn.line {
+  color: var(--ink);
+}
+
+.pc-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 44px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.pc-facts small {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.pc-facts strong {
+  font-weight: 500;
+}
+
+/* Two columns: reading column and sticky map */
+.pc-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 56px;
+  align-items: start;
+  padding: 44px 0 20px;
+}
+
+main .pc-main section {
+  padding: 0 0 46px;
+}
+
+.pc-main .sub {
+  max-width: 62ch;
+}
+
+/* Numbered list of places */
+.pc-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pc-list li {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.pc-list li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.pc-num {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font: 600 15px var(--body);
+  color: #fff;
+  background: var(--ink);
+}
+
+.pc-list h3 {
+  margin: 4px 0 6px;
+}
+
+.pc-list p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+/* Things to do and practical notes: text only */
+.pc-things {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 40px;
+}
+
+.pc-things h3,
+.pc-notes h3 {
+  font-size: 19px;
+}
+
+.pc-things p,
+.pc-notes p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.pc-notes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 40px;
+}
+
+.pc-notes > div {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.pc-time {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.pc-time h2 {
+  font-size: clamp(24px, 2.6vw, 30px);
+}
+
+/* Sticky map */
+.pc-aside {
+  position: sticky;
+  top: 20px;
+}
+
+.pc-aside h2 {
+  margin-bottom: 14px;
+  font-size: 26px;
+}
+
+.pc-aside .attraction-map {
+  height: 430px;
+}
+
+.pc-mapnote {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Call to action */
+.pc-cta {
+  padding: 56px 0;
+  text-align: center;
+  background: #f4f6f9;
+}
+
+.pc-cta p {
+  margin: 0 0 22px;
+  color: var(--muted);
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+  .pc-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .pc-aside {
+    position: static;
+  }
+}
+
+@media (max-width: 620px) {
+  .pc-things,
+  .pc-notes,
+  .pc-time {
+    grid-template-columns: 1fr;
+  }
+
+  .pc-aside .attraction-map {
+    height: 340px;
+  }
+}

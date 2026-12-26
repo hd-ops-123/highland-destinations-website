@@ -1,0 +1,470 @@
+/* All-itineraries page: heading, photo cards and side column.
+Loaded after site.css and pages.css, so it only affects pages that link it. */
+
+/* The side column replaces the fixed contact buttons on this page */
+body.itin-page {
+  padding-bottom: 0;
+}
+
+.it-main {
+  padding-top: 48px;
+}
+
+/* Use about 90% of the screen (up to 1500px) like the v2 page; the rest of the site keeps its normal width */
+.it-main {
+  width: 100%;
+}
+
+.it-main > .wrap {
+  width: min(1500px, 92%);
+  max-width: 1500px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0;
+}
+
+.it-head {
+  max-width: 70ch;
+  margin: 0 0 28px;
+}
+
+.it-head h1 {
+  margin: 0 0 10px;
+  font-size: clamp(28px, 3.6vw, 38px);
+}
+
+.it-head h2 {
+  margin-bottom: 10px;
+}
+
+.it-head .sub {
+  margin: 0;
+}
+
+.it-layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  gap: 24px;
+  align-items: start;
+}
+
+.it-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Card */
+.it-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  /* overflow:hidden; */
+}
+
+.it-photo {
+  position: relative;
+  display: block;
+  height: 250px;
+  isolation: isolate;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, #2b3a55, #8a6a35);
+}
+
+.it-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  transition: transform .5s;
+}
+
+.it-photo:hover img {
+  transform: scale(1.05);
+}
+
+.it-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(16, 26, 48, 0) 0%, rgba(16, 26, 48, .45) 40%, rgba(16, 26, 48, .94) 100%);
+}
+
+.it-photo:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: -3px;
+}
+
+.it-start {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 9px;
+  font-size: 10px;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, .6);
+  border-radius: 999px;
+  background: rgba(16, 26, 48, .8);
+}
+
+.it-over {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+}
+
+.it-dur {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #e9c58f;
+}
+
+.it-over h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.it-route {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px 6px;
+  padding-top: 5px;
+  font-size: 10.5px;
+  border-top: 1px dashed rgba(255, 255, 255, .45);
+}
+
+.it-route span + span::before {
+  content: "›";
+  margin-right: 8px;
+  color: #e9c58f;
+}
+
+/* Price strip and buttons */
+.it-price span {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.it-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+  padding: 8px 10px 10px;
+}
+
+.it-price {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.it-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.it-actions .btn, .it-box .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 6px;
+  font-size: 11px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.it-actions .btn {
+  min-width: 0;
+}
+
+/* Side by side at every width: "Enquire Now" keeps its natural size, "Chat on WhatsApp" takes the rest and wraps onto two lines on slim cards */
+.it-actions .btn.line {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.it-actions .btn.wa {
+  flex: 1 1 0;
+}
+
+.it-actions .btn svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+
+/* Side column */
+.it-side {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: sticky;
+  top: 16px;
+}
+
+.it-box {
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.it-box h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.it-box p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.it-box .btn {
+  display: flex;
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px 14px;
+  font-size: 14px;
+}
+
+.it-phone {
+  margin: 14px 0 0 !important;
+  text-align: center;
+  font-size: 13px !important;
+}
+
+.it-phone strong {
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.it-note p {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+}
+
+/* Smaller screens: 4 cards per row on large screens, then 3, then 2, then 1 (as on the v2 page) */
+@media (max-width: 1339px) {
+  .it-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 1099px) {
+  .it-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+@media (max-width: 900px) {
+  .it-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .it-side {
+    position: static;
+  }
+
+}
+@media (max-width: 520px) {
+  .it-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .it-photo {
+    height: 240px;
+  }
+
+}
+/* Compact departure and overnight city filters */
+.itinerary-filter {
+  width: min(100%, 680px);
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 10px;
+  margin-top: 16px;
+  padding: 11px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.it-filter-field {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.it-filter-field label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.it-filter-field select {
+  width: 100%;
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+.it-filter-field select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.it-filter-field select:disabled {
+  color: var(--muted);
+  background: #f6f5f2;
+}
+
+.it-filter-status {
+  width: min(100%, 680px);
+  min-height: 16px;
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.it-card[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 520px) {
+  .itinerary-filter {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+.it-filter-field label,
+.it-filter-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.it-filter-city {
+  position: relative;
+}
+
+.it-multi-trigger {
+  width: 100%;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.it-multi-trigger > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.it-multi-trigger:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.it-multi-trigger:disabled {
+  color: var(--muted);
+  background: #f6f5f2;
+  cursor: not-allowed;
+}
+
+.it-multi-panel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  min-width: 230px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(16, 26, 48, .14);
+}
+
+.it-multi-panel[hidden] {
+  display: none;
+}
+
+.it-multi-options {
+  max-height: 190px;
+  overflow-y: auto;
+}
+
+.it-multi-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 6px;
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.it-multi-option:hover {
+  background: #f6f5f2;
+}
+
+.it-multi-option input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+.it-multi-clear {
+  width: 100%;
+  margin-top: 5px;
+  padding: 7px 6px 2px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 11px;
+  text-align: left;
+  cursor: pointer;
+}
