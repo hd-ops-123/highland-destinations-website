@@ -10,3 +10,29 @@ body:has(.phero) .phero { background: linear-gradient(120deg, rgba(12,35,29,.58)
 .sample-day { padding: 22px 24px; margin: 0 0 16px; border: 1px solid rgba(20,55,43,.14); border-radius: 16px; background: rgba(255,255,255,.82); }
 .sample-day h3 { margin: 0 0 8px; }
 .sample-day p { margin: 0; }
+
+.nepal-roundup-page .nepal-route-list { border-top: 1px solid var(--gt-line); }
+.nepal-roundup-page .nepal-route-item { display:grid; grid-template-columns:190px 42px minmax(0,1fr) 92px; align-items:center; gap:18px; padding:16px 0; border-bottom:1px solid var(--gt-line); color:inherit; text-decoration:none; }
+.nepal-roundup-page .nepal-route-item:focus-visible { outline:3px solid #a98143; outline-offset:4px; border-radius:5px; }
+.nepal-roundup-page .nepal-route-item > img { width:100%; height:126px; object-fit:cover; border-radius:12px; }
+.nepal-roundup-page .nepal-route-number { color:#a47d42; font:600 20px/1.3 Fraunces,Georgia,serif; }
+.nepal-roundup-page .nepal-route-copy { display:grid; min-width:0; gap:5px; }
+.nepal-roundup-page .nepal-route-copy .gt-card-label { margin:0; }
+.nepal-roundup-page .nepal-route-copy strong { font:600 22px/1.2 Fraunces,Georgia,serif; }
+.nepal-roundup-page .nepal-route-copy > span:last-child { color:var(--gt-muted); line-height:1.55; }
+.nepal-roundup-page .nepal-route-cta { justify-self:end; white-space:nowrap; color:#a23d36; font-size:13px; font-weight:700; }
+.nepal-roundup-page .nepal-route-item:hover .nepal-route-cta { text-decoration:underline; text-underline-offset:3px; }
+.nepal-roundup-page .infocard a { color:#765623; font-weight:600; text-underline-offset:3px; }
+@media(max-width:760px) {
+  .nepal-roundup-page .nepal-route-item { grid-template-columns:140px 32px minmax(0,1fr); gap:12px; }
+  .nepal-roundup-page .nepal-route-item > img { height:112px; }
+  .nepal-roundup-page .nepal-route-cta { grid-column:3; justify-self:start; }
+}
+@media(max-width:520px) {
+  .nepal-roundup-page .nepal-route-item { grid-template-columns:86px 28px minmax(0,1fr); gap:9px; padding:13px 0; }
+  .nepal-roundup-page .nepal-route-item > img { height:86px; }
+  .nepal-roundup-page .nepal-route-copy strong { font-size:18px; }
+  .nepal-roundup-page .nepal-route-copy > span:last-child { font-size:13px; }
+  .nepal-roundup-page .nepal-route-number { font-size:16px; }
+  .nepal-roundup-page .nepal-route-cta { grid-column:3; }
+}

@@ -6,7 +6,7 @@ PROJECT STRUCTURE
 
 - index.html is the website homepage.
 - bhutan/ contains the Bhutan complete guide and index (places, route planning, how to reach Bhutan, pre-trip guidance and FAQs), destination guides, itinerary hub and package pages.
-- nepal/ contains the Nepal overview, city guides, itinerary hub and package pages.
+- nepal/ contains the Nepal complete guide and index (destination roundup, routes, how to reach Nepal, pre-trip guidance and FAQs), city guides, itinerary hub and package pages.
 - northeast/ contains the Northeast India overview, state indexes, destination guides and itinerary hub. State folders include Assam, Arunachal Pradesh, Meghalaya, Manipur, Mizoram, Nagaland, Sikkim and Tripura.
 - css/ contains shared and destination-specific stylesheets.
 - js/site.js contains shared page behavior and the single site-wide GST setting.
