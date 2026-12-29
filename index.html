@@ -4,35 +4,152 @@
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
-  <title>Himalayan Journeys: Bhutan, Nepal, Sikkim &amp; Northeast India | Highland Destinations</title>
+  <title>Private Himalayan Tours | Bhutan, Nepal &amp; Northeast India | Highland Destinations</title>
   <meta
-    content="Highland Destinations designs private journeys through Bhutan, Nepal, Sikkim and Northeast India for travellers, planned by an experienced Himalayan travel consultant."
-    name="description" />
-  <!-- Replace https://highlanddestinations.in with your real address before launch -->
+    name="description"
+    content="Explore private Himalayan journeys through Bhutan, Nepal, Sikkim and Northeast India, planned around your interests, preferred pace and travel style."
+  />
   <link href="https://highlanddestinations.in/" rel="canonical" />
+
   <meta content="website" property="og:type" />
-  <link href="/images/brand/favicon.png" rel="icon" />
-  <meta content="Highland Destinations: Journeys Beyond the Ordinary" property="og:title" />
-  <meta content="Private journeys through Bhutan, Nepal, Sikkim and Northeast India." property="og:description" />
+  <meta content="Highland Destinations" property="og:site_name" />
+  <meta content="https://highlanddestinations.in/" property="og:url" />
+  <meta content="Private Himalayan Tours | Bhutan, Nepal &amp; Northeast India | Highland Destinations" property="og:title" />
+  <meta
+    content="Private Himalayan journeys through Bhutan, Nepal, Sikkim and Northeast India, thoughtfully planned around your interests and pace."
+    property="og:description"
+  />
   <meta content="https://highlanddestinations.in/images/landing/bhutan.webp" property="og:image" />
+  <meta content="Bhutan Himalayan valley landscape" property="og:image:alt" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Private Himalayan Tours | Bhutan, Nepal &amp; Northeast India | Highland Destinations" />
+  <meta
+    name="twitter:description"
+    content="Private Himalayan journeys through Bhutan, Nepal, Sikkim and Northeast India, thoughtfully planned around your interests and pace."
+  />
+  <meta name="twitter:image" content="https://highlanddestinations.in/images/landing/bhutan.webp" />
+  <meta name="twitter:image:alt" content="Bhutan Himalayan valley landscape" />
+
+  <link href="/images/brand/favicon.png" rel="icon" />
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Figtree:wght@400;500;600&amp;display=swap"
-    rel="stylesheet" />
+    rel="stylesheet"
+  />
   <link href="css/site.css" rel="stylesheet" />
   <link href="css/landing.css" rel="stylesheet" />
-  <script
-    type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Highland Destinations","slogan":"Journeys Beyond the Ordinary","description":"Private Himalayan travel planning for travellers.","areaServed":["Bhutan","Nepal","Sikkim","Northeast India"],"telephone":"+918700203218"}</script>
+
+  <style>
+    .hd-approach {
+      padding-block: clamp(3rem, 6vw, 5.5rem);
+    }
+
+    .hd-approach .approach-intro {
+      max-width: 58rem;
+    }
+
+    .hd-approach .approach-points {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+
+    .hd-approach .approach-points li {
+      border-top: 1px solid rgba(23, 63, 50, 0.24);
+      padding-top: 1rem;
+    }
+
+    .hd-approach .approach-points h3 {
+      margin: 0 0 0.5rem;
+    }
+
+    .hd-approach .approach-points p {
+      margin: 0;
+    }
+
+    @media (max-width: 760px) {
+      .hd-approach .approach-points {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hd-approach .approach-points {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TravelAgency",
+          "@id": "https://highlanddestinations.in/#organization",
+          "name": "Highland Destinations",
+          "url": "https://highlanddestinations.in/",
+          "slogan": "Journeys Beyond the Ordinary",
+          "description": "Highland Destinations plans private, tailor-made journeys through Bhutan, Nepal, Sikkim and Northeast India, with thoughtful routes shaped around each traveller's interests and preferred pace.",
+          "telephone": "+918700203218",
+          "email": "info.highlanddestinations@gmail.com",
+          "logo": "https://highlanddestinations.in/images/brand/logo-nav.png",
+          "image": "https://highlanddestinations.in/images/landing/bhutan.webp",
+          "sameAs": [
+            "https://www.instagram.com/highlanddestinations/"
+          ],
+          "areaServed": [
+            { "@type": "Country", "name": "Bhutan" },
+            { "@type": "Country", "name": "Nepal" },
+            { "@type": "AdministrativeArea", "name": "Sikkim, India" },
+            { "@type": "AdministrativeArea", "name": "Northeast India" }
+          ],
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "55, 2nd Floor, Lane-2, Westend Marg, Saidulajab, Near Saket Metro Station",
+            "addressLocality": "Delhi",
+            "postalCode": "110030",
+            "addressCountry": "IN"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "travel enquiries",
+            "telephone": "+918700203218",
+            "email": "info.highlanddestinations@gmail.com",
+            "availableLanguage": "English"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://highlanddestinations.in/#website",
+          "url": "https://highlanddestinations.in/",
+          "name": "Highland Destinations",
+          "alternateName": "Highland Destinations — Journeys Beyond the Ordinary",
+          "inLanguage": "en-IN",
+          "publisher": {
+            "@id": "https://highlanddestinations.in/#organization"
+          }
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body class="landing-page">
   <header class="site-nav">
     <div class="wrap">
-      <a class="brand" href="index.html"><img width="900" height="256"
-          alt="Highland Destinations: Journeys Beyond the Ordinary" src="images/brand/logo-nav.png" /></a>
+      <a class="brand" href="index.html" aria-label="Highland Destinations home">
+        <img width="900" height="256" alt="Highland Destinations: Journeys Beyond the Ordinary" src="images/brand/logo-nav.png" />
+      </a>
       <button aria-expanded="false" aria-label="Menu" class="nav-toggle">☰</button>
       <ul class="nav-links">
-        <li class="has-dd"><button type="button" class="dd-toggle" aria-expanded="false" aria-haspopup="true"
-            aria-controls="dd-destinations">Destinations <span aria-hidden="true">&#9662;</span></button>
+        <li class="has-dd">
+          <button type="button" class="dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="dd-destinations">
+            Destinations <span aria-hidden="true">&#9662;</span>
+          </button>
           <ul class="dd" id="dd-destinations">
             <li><a href="bhutan/index.html">Bhutan</a></li>
             <li><a href="nepal/index.html">Nepal</a></li>
@@ -43,51 +160,101 @@
       </ul>
     </div>
   </header>
+
   <aside aria-label="Contact us" class="landing-contact-rail">
-    <a class="wa" href="https://wa.me/918700203218?text=Hello%20Highland%20Destinations%2C%20I%20would%20like%20to%20plan%20a%20trip"><span aria-hidden="true">✆</span>WhatsApp</a>
+    <a class="wa" href="https://wa.me/918700203218?text=Hello%20Highland%20Destinations%2C%20I%20would%20like%20to%20plan%20a%20trip">
+      <span aria-hidden="true">✆</span>WhatsApp
+    </a>
     <a href="mailto:info.highlanddestinations@gmail.com?subject=Travel%20enquiry"><span aria-hidden="true">✉</span>Email</a>
-    <a class="instagram" href="https://www.instagram.com/highlanddestinations/" target="_blank" rel="noopener" aria-label="Visit Highland Destinations on Instagram"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:block"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"></circle></svg>Instagram</a>
+    <a class="instagram" href="https://www.instagram.com/highlanddestinations/" target="_blank" rel="noopener" aria-label="Visit Highland Destinations on Instagram">
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="display:block">
+        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+        <circle cx="12" cy="12" r="4"></circle>
+        <circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"></circle>
+      </svg>
+      Instagram
+    </a>
   </aside>
+
   <main>
     <section class="hero" id="destinations">
       <div aria-hidden="true" class="stage">
-        <img width="1920" height="1920" alt="" class="bg" data-dest="bhutan" decoding="async"
-          onerror="this.style.display='none'" src="images/landing/landing-bhutan.webp" />
-        <img width="1920" height="1309" alt="" class="bg" data-dest="nepal" decoding="async"
-          onerror="this.style.display='none'" src="images/landing/landing-nepal.webp" />
-        <img width="1920" height="2549" alt="" class="bg" data-dest="northeast" decoding="async"
-          onerror="this.style.display='none'" src="images/landing/landing-northeast.webp" />
+        <img width="1920" height="1920" alt="" class="bg" data-dest="bhutan" decoding="async" onerror="this.style.display='none'" src="images/landing/landing-bhutan.webp" />
+        <img width="1920" height="1309" alt="" class="bg" data-dest="nepal" decoding="async" onerror="this.style.display='none'" src="images/landing/landing-nepal.webp" />
+        <img width="1920" height="2549" alt="" class="bg" data-dest="northeast" decoding="async" onerror="this.style.display='none'" src="images/landing/landing-northeast.webp" />
         <div class="shade"></div>
       </div>
       <div class="wrap">
-        <h1>Journeys beyond the ordinary</h1>
-        <p class="lead">Private, well-paced travel through the eastern Himalaya, planned in detail by a consultant who
-          has spent years building these routes.</p>
+        <p class="eyebrow">Journeys beyond the ordinary</p>
+        <h1>Private Himalayan Tours, Thoughtfully Planned</h1>
+        <p class="lead">
+          Explore Bhutan, Nepal, Sikkim and Northeast India through private, well-paced journeys shaped around your interests,
+          travel dates and preferred style of travel. Each route is planned in detail by a consultant with years of experience
+          building journeys across the Himalaya.
+        </p>
         <div class="cards">
           <a class="card" data-dest="bhutan" href="bhutan/index.html">
             <h2>Bhutan</h2>
-            <p>Dzong-lined valleys, monastery trails and festival seasons.</p><span class="tag">Explore Bhutan
-              →</span>
+            <p>Dzong-lined valleys, monastery trails and festival seasons.</p>
+            <span class="tag">Explore Bhutan →</span>
           </a>
           <a class="card" data-dest="nepal" href="nepal/index.html">
             <h2>Nepal</h2>
-            <p>Kathmandu, Pokhara and the quiet foothill villages.</p><span class="tag">Explore Nepal →</span>
+            <p>Kathmandu, Pokhara and the quiet foothill villages.</p>
+            <span class="tag">Explore Nepal →</span>
           </a>
-          <!-- <a class="card" data-dest="sikkim" href="northeast/sikkim/index.html">
-            <h2>Sikkim</h2>
-            <p>Gangtok, high-altitude lakes and Kanchenjunga views.</p><span class="tag">Explore Sikkim →</span>
-          </a> -->
           <a class="card" data-dest="northeast" href="northeast/index.html">
             <h2>Northeast India</h2>
-            <p>Assam, Meghalaya and Arunachal Pradesh.</p><span class="tag">Explore Northeast India →</span>
+            <p>Explore Sikkim, Assam, Meghalaya and Arunachal Pradesh.</p>
+            <span class="tag">Explore Northeast India →</span>
           </a>
         </div>
       </div>
     </section>
+
+    <section class="section hd-approach" id="our-approach">
+      <div class="wrap">
+        <div class="approach-intro">
+          <p class="eyebrow">A more personal way to travel</p>
+          <h2>A More Personal Way to Explore the Himalayas</h2>
+          <p class="lead">
+            Every traveller has a different idea of the perfect journey. At Highland Destinations, we plan private Himalayan
+            holidays around your interests, preferred pace and travel style. From cultural discoveries and mountain escapes
+            to family holidays and leisurely journeys, we bring together carefully planned routes, private travel arrangements
+            and thoughtfully selected stays.
+          </p>
+          <p>
+            Whether you are exploring Bhutan, discovering Nepal or travelling through Sikkim and the wider Northeast India
+            region, our aim is to make every journey feel personal, considered and comfortable. Accommodation options can be
+            tailored to your preferences, including carefully selected 4-star and 5-star stays, subject to availability.
+          </p>
+        </div>
+        <ul class="approach-points">
+          <li>
+            <h3>Private &amp; customised journeys</h3>
+            <p>Routes shaped around your dates, interests, group and preferred pace.</p>
+          </li>
+          <li>
+            <h3>Thoughtful accommodation</h3>
+            <p>Stay options selected to suit your comfort preferences and travel style.</p>
+          </li>
+          <li>
+            <h3>Considered route planning</h3>
+            <p>Practical journeys that balance travel time, experiences and time to explore.</p>
+          </li>
+          <li>
+            <h3>Personal coordination</h3>
+            <p>One-to-one assistance as your travel plans take shape.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section" id="enquire">
       <div class="wrap">
         <h2>Start a conversation</h2>
-        <p class="lead">Tell us what you have in mind. Travellers and agents are both welcome, and we reply personally.
+        <p class="lead">
+          Tell us what you have in mind. Travellers and agents are both welcome, and we reply personally.
         </p>
         <div class="enquire-box">
           <form action="https://formspree.io/f/mbgyrdbw" class="form" data-ajax="" method="POST">
@@ -105,8 +272,7 @@
               </select></label>
             <label>Preferred travel date<input name="travel_date" type="date" /></label>
             <label>Number of travellers<input min="1" name="travellers" type="number" value="2" /></label>
-            <label class="full">Your plans and interests<textarea name="message"
-                placeholder="Trip length, interests, hotel preferences, ages of children" rows="4"></textarea></label>
+            <label class="full">Your plans and interests<textarea name="message" placeholder="Trip length, interests, hotel preferences, ages of children" rows="4"></textarea></label>
             <div class="full"><button class="btn" type="submit">Send enquiry</button></div>
             <p aria-live="polite" class="form-note full"></p>
           </form>
@@ -114,11 +280,14 @@
       </div>
     </section>
   </main>
+
   <footer class="site-footer" id="footer">
     <div class="wrap">
       <div class="footer-grid">
-        <div><a class="footer-logo" href="index.html"><img width="700" height="583" alt="Highland Destinations logo"
-              src="images/brand/logo-footer.webp" /></a>
+        <div>
+          <a class="footer-logo" href="index.html">
+            <img width="700" height="583" alt="Highland Destinations logo" src="images/brand/logo-footer.webp" />
+          </a>
           <p>Private travel planning across Bhutan, Nepal, Sikkim and Northeast India.</p>
         </div>
         <div>
@@ -132,33 +301,45 @@
         <div>
           <h3>Contact</h3>
           <ul>
-            <li><a href="https://wa.me/918700203218">WhatsApp +91 87002 03218</a></li>
+            <li><a href="https://wa.me/918700203218">WhatsApp +91 8700 20 3218</a></li>
             <li><a href="mailto:info.highlanddestinations@gmail.com">info.highlanddestinations@gmail.com</a></li>
-
           </ul>
         </div>
         <div>
           <h3>Our offices</h3>
-          <address><strong>Head office, Delhi</strong>55, 2nd Floor, Lane-2, Westend Marg, Saidulajab, Near Saket Metro
-            Station, Delhi 110030, India</address>
-          <address><strong>Bhutan office, Thimphu</strong>Flat 014, Samteling Zur Lam, 8 Gaa, Babena NW, Thimphu, Bhutan
+          <address>
+            <strong>Head office, Delhi</strong><br />
+            55, 2nd Floor, Lane-2, Westend Marg, Saidulajab, Near Saket Metro Station, Delhi 110030, India
+          </address>
+          <address>
+            <strong>Bhutan office, Thimphu</strong><br />
+            Flat 014, Samteling Zur Lam, 8 Gaa, Babena NW, Thimphu, Bhutan
           </address>
         </div>
       </div>
       <div class="footer-base">© <span data-year="">2026</span> Highland Destinations. All rights reserved.</div>
     </div>
   </footer>
+
   <script src="js/site.js"></script>
   <script>
     // Landing page: change the background photo when a destination card is hovered, focused or tapped.
     const bgs = document.querySelectorAll('.bg');
-    function show(d) { bgs.forEach(b => b.classList.toggle('on', b.dataset.dest === d)) }
+    function show(d) {
+      bgs.forEach(b => b.classList.toggle('on', b.dataset.dest === d));
+    }
     document.querySelectorAll('.card').forEach(c => {
       ['mouseenter', 'focus', 'touchstart'].forEach(ev => c.addEventListener(ev, () => show(c.dataset.dest), { passive: true }));
     });
     show('bhutan');
-    // Calendar: no past dates
-    const d = document.querySelector('input[type=date]'); if (d) d.min = new Date().toISOString().split('T')[0];
+
+    // Calendar: prevent selecting dates before today using the visitor's local date.
+    const d = document.querySelector('input[type=date]');
+    if (d) {
+      const today = new Date();
+      const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split('T')[0];
+      d.min = localToday;
+    }
   </script>
 </body>
 
